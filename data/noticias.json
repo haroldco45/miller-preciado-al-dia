@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-26T01:47:16-05:00",
+  "actualizado": "2026-12-01T01:34:56-05:00",
   "fuente": "robot",
   "noticias": [
     {
@@ -116,6 +116,14 @@
     }
   ],
   "podcast": [
+    {
+      "titulo": "Agricultura regenerativa: así Bayer esta transformando el sector agropecuario",
+      "fecha": "2026-11-30",
+      "resumen": "¿Cómo transformar la agricultura en Colombia para producir más, ser más rentables y cuidar los recursos naturales? En este episodio de AgroApasionados conversamos con Catalina Gómez, Regional Business Manager de Bayer para Colombia y Ecuador, sobre los grandes desafíos y oportunidades que están tran",
+      "link": "https://podcasters.spotify.com/pod/show/agro-voces/episodes/Agricultura-regenerativa-as-Bayer-esta-transformando-el-sector-agropecuario-e3t9fcd",
+      "audio": "https://anchor.fm/s/f17c5578/podcast/play/130382669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438001592-44100-2-a5b98413571338.mp3",
+      "imagen": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40414574/40414574-1758557467699-6b09b0306989a.jpg"
+    },
     {
       "titulo": "Distribución de insumos agrícolas: cómo innovar y reducir costos en el agro colombiano",
       "fecha": "2026-11-23",
@@ -346,14 +354,6 @@
       "resumen": "En este episodio de Agroapasionados Podcast , conversamos con Juan Manuel Telez, CEO de Greenlab Colombia , una empresa pionera en el mercado del cann4bismedicinal en Colombia. Hablamos sobre cómo nació este proyecto, los retos de emprender en una industria altamente regulada, las oportunidades en l",
       "link": "https://podcasters.spotify.com/pod/show/agro-voces/episodes/Cann4bis-medicinal-Una-oportunidad-real-para-los-campesinos-colombianos-e396a1j",
       "audio": "https://anchor.fm/s/f17c5578/podcast/play/109307379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-6%2F408785870-44100-2-26957f3304b5d.mp3",
-      "imagen": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40414574/40414574-1758557467699-6b09b0306989a.jpg"
-    },
-    {
-      "titulo": "El futuro del arándano en Colombia",
-      "fecha": "2025-09-29",
-      "resumen": "¡Bienvenidos a un nuevo episodio de#AgroapasionadosPodcast! En esta ocasión hablamos con Fredy Cortés , presidente de Asocolblue , quien nos cuenta cómo esta asociación está transformando el panorama de los arándanos en Colombia . Hablamos sobre la evolución del sector en los últimos 5 años, los pri",
-      "link": "https://podcasters.spotify.com/pod/show/agro-voces/episodes/El-futuro-del-arndano-en-Colombia-e38sk44",
-      "audio": "https://anchor.fm/s/f17c5578/podcast/play/108990020/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-29%2F408372497-44100-2-bed9f3557f348.mp3",
       "imagen": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40414574/40414574-1758557467699-6b09b0306989a.jpg"
     }
   ],
